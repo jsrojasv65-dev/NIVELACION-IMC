@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nivelación - Calculadora IMC</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #74ebd5, #9face6);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header, footer {
+      background-color: #222;
+      color: white;
+      padding: 15px;
+      width: 100%;
+      text-align: center;
+    }
+    .nivelacion {
+      margin: 20px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #222;
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    main {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input {
+      padding: 8px;
+      margin-top: 5px;
+      border: 2px solid #9face6;
+      border-radius: 10px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      background: #74ebd5;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #9face6;
+      color: white;
+    }
+    #resultado {
+      margin-top: 20px;
+      font-size: 16px;
+    }
+    #mensaje {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Calculadora de Índice de Masa Corporal (IMC)</h1>
+  </header>
+
+  <!-- Texto de nivelación -->
+  <div class="nivelacion">
+    NIVELACIÓN SEBASTIÁN ROJAS 11-07
+  </div>
+
+  <main>
+    <section>
+      <form id="formIMC">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" step="0.1" required>
+
+        <label for="altura">Altura (m):</label>
+        <input type="number" id="altura" step="0.01" required>
+
+        <button type="submit">Calcular IMC</button>
+      </form>
+    </section>
+
+    <section id="resultado">
+      <h2>Resultado</h2>
+      <p id="mensaje">Ingrese sus datos para calcular el IMC.</p>
+    </
+
